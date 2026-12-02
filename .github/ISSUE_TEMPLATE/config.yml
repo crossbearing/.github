@@ -11,6 +11,3 @@ contact_links:
   - name: Check a package yourself
     url: https://github.com/crossbearing/verify
     about: The MIT, zero-dependency offline verifier. Re-derive any package's hash chain and signature without contacting us.
-  - name: Become a design partner
-    url: mailto:hello@crossbearing.dev?subject=crossbearing%20%C2%B7%20design%20partner
-    about: For AI-product teams under SOC 2 / ISO 42001 / security-review pressure.

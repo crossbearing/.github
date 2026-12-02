@@ -25,5 +25,5 @@ labels: verification
 
 ## Where the package came from
 
-<!-- Emitted by the engine, produced by a partner, hand-built for a test?
+<!-- Emitted by the engine, handed to you by someone else, hand-built for a test?
      Don't attach a package containing anything you can't share publicly. -->

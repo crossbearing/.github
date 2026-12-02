@@ -3,8 +3,8 @@
 > A read-only evidence engine that corroborates what AI agents claim they did
 > against the records the infrastructure already keeps — CloudTrail, GCP and
 > Azure audit logs, Kubernetes audit, GitHub audit — and emits signed,
-> auditor-ready evidence. It runs inside the customer's own cloud account,
-> holds no customer data, and cannot write to the environments it reads.
+> auditor-ready evidence. It runs inside your own cloud account, has no backend
+> that holds your data, and cannot write to the environments it reads.
 
 This file is the machine-readable index of the organization's public surface.
 Every factual claim below is externally checkable — the licences, the
@@ -32,7 +32,7 @@ dependency counts, the paths — and is meant to stay that way.
 
 `aep/1` is the Agent Evidence Package format the engine emits and the verifier
 checks. Findings are hash-chained from a genesis anchored to the report window
-and match policy, signed with a KMS key the customer names, and each finding
+and match policy, signed with a KMS key the operator names, and each finding
 carries a re-fetchable locator and digest. Edit, reorder, or drop one finding
 and every downstream hash changes and the signature stops verifying.
 
@@ -57,5 +57,5 @@ nothing.
 
 ## Optional
 
-- [crossbearing.dev](https://crossbearing.dev): the product site and the
-  five-minute divergence demo.
+- [crossbearing.dev](https://crossbearing.dev): the product site and a
+  recorded run of the divergence report.
