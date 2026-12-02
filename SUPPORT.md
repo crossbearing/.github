@@ -57,7 +57,8 @@ Run it yourself. The engine,
 source-available under FSL-1.1-ALv2, which permits internal use and rules out a
 competing commercial product or service; each release converts to Apache 2.0
 two years after it ships. The verifier and the scenarios are MIT.
-[crossbearing.dev](https://crossbearing.dev) has the five-minute demo.
+[crossbearing.dev](https://crossbearing.dev) shows a recorded run of the
+divergence report.
 
 ## What we don't promise
 

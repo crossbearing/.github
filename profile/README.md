@@ -60,8 +60,8 @@ read-only role connects it.
 
 ### Where to look
 
-- 🌐 **[crossbearing.dev](https://crossbearing.dev)** — the product, and the
-  five-minute divergence demo.
+- 🌐 **[crossbearing.dev](https://crossbearing.dev)** — the product, and a
+  recorded run of the divergence report.
 - ⚙️ **[crossbearing/crossbearing](https://github.com/crossbearing/crossbearing)** —
   the engine (source-available, FSL). `./demo/run.sh` shows the divergence
   report offline in about five seconds.
@@ -74,7 +74,7 @@ read-only role connects it.
 
 ### Who built this
 
-crossbearing was built in 2026 by Brandon Stokes ([@stxkxs](https://github.com/stxkxs)), a
+Crossbearing was built in 2026 by Brandon Stokes ([@stxkxs](https://github.com/stxkxs)), a
 platform engineer with SRE and consulting experience at Sony Interactive Entertainment,
 Thoughtworks and Pivotal Labs. Questions about the engine or the evidence format: open an issue
 on [crossbearing/crossbearing](https://github.com/crossbearing/crossbearing/issues). Contact:

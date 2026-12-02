@@ -57,5 +57,5 @@ nothing.
 
 ## Optional
 
-- [crossbearing.dev](https://crossbearing.dev): the product site and the
-  five-minute divergence demo.
+- [crossbearing.dev](https://crossbearing.dev): the product site and a
+  recorded run of the divergence report.
