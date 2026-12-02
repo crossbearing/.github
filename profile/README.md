@@ -9,7 +9,7 @@
 
 **A read-only evidence engine that runs in your own cloud account.**
 
-[crossbearing.dev](https://crossbearing.dev) &nbsp;·&nbsp; [the offline verifier](https://github.com/crossbearing/verify) &nbsp;·&nbsp; [become a design partner](mailto:hello@crossbearing.dev?subject=crossbearing%20%C2%B7%20design%20partner)
+[crossbearing.dev](https://crossbearing.dev) &nbsp;·&nbsp; [the engine](https://github.com/crossbearing/crossbearing) &nbsp;·&nbsp; [the offline verifier](https://github.com/crossbearing/verify)
 
 </div>
 
@@ -56,7 +56,7 @@ read-only role connects it.
   engine. Re-derive any package's hash chain and signature on your own machine.
 - **A lean supply chain is a product property.** The engine's dependency tree
   is a single upstream vendor (AWS SDK + smithy), all Apache-2.0 — short enough
-  that a buyer can actually review the SBOM.
+  that a reviewer can actually read the SBOM.
 
 ### Where to look
 
@@ -72,12 +72,12 @@ read-only role connects it.
   public, zero-dependency Agent Evidence Package verifier (MIT). Start here if
   you've been handed a package and want to check it.
 
-### Become a design partner
+### Who built this
 
-We're working with a small number of AI-product teams under SOC 2 / ISO 42001 /
-customer-security-review pressure who want evidence of what their agents
-*actually did*, not just what they said.
-
-**→ [hello@crossbearing.dev](mailto:hello@crossbearing.dev?subject=crossbearing%20%C2%B7%20design%20partner)** &nbsp;·&nbsp; or take a fix from [crossbearing.dev](https://crossbearing.dev).
+crossbearing was built in 2026 by Brandon Stokes ([@stxkxs](https://github.com/stxkxs)), a
+platform engineer with SRE and consulting experience at Sony Interactive Entertainment,
+Thoughtworks and Pivotal Labs. Questions about the engine or the evidence format: open an issue
+on [crossbearing/crossbearing](https://github.com/crossbearing/crossbearing/issues). Contact:
+[stxkxs.dev](https://stxkxs.dev).
 
 <sub>Security: see the [security policy](https://github.com/crossbearing/.github/blob/main/SECURITY.md). Found something? Report it privately to <a href="mailto:hello@crossbearing.dev?subject=Security%20%C2%B7%20crossbearing">hello@crossbearing.dev</a>.</sub>

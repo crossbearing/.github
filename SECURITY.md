@@ -13,11 +13,11 @@ anything that could undermine the **integrity of the evidence** or the
 Use GitHub's private vulnerability reporting: open the **Security** tab of the
 affected repository and choose **Report a vulnerability**. It is enabled on every
 public crossbearing repository. The report stays private between you and the
-maintainers, and it keeps the whole exchange attached to the code it concerns.
+maintainer, and it keeps the whole exchange attached to the code it concerns.
 
 If you'd rather not go through GitHub, email
 **[hello@crossbearing.dev](mailto:hello@crossbearing.dev?subject=Security%20%C2%B7%20crossbearing)**
-with `Security` in the subject. Same people, same queue.
+with `Security` in the subject. Same person, same queue.
 
 Please **do not** report it anywhere public — not an issue, not a pull request,
 not any public discussion channel, here or elsewhere. If you're unsure whether
@@ -32,8 +32,8 @@ Helpful to include:
   let the engine perform a write against a customer environment.
 
 We'll acknowledge your report within **3 business days**, keep you updated as we
-investigate, and credit you when a fix ships if you'd like the credit. We're an
-early-stage team, so timelines are honest rather than contractual — but
+investigate, and credit you when a fix ships if you'd like the credit. Crossbearing
+has one maintainer, so timelines are honest rather than contractual — but
 integrity reports go to the front of the queue.
 
 If you need to encrypt your report, say so in a first plaintext email (no
@@ -67,7 +67,7 @@ sensitive details) and we'll arrange a key.
 
 ## Verifying released evidence
 
-You don't have to trust us to check a package we (or one of our partners)
+You don't have to trust us to check a package the engine
 produced. [`crossbearing/verify`](https://github.com/crossbearing/verify) is an
 MIT-licensed, zero-dependency tool that re-derives an Agent Evidence Package's
 hash chain and signature **offline**, without importing the engine. If a

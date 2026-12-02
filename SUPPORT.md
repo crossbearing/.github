@@ -52,14 +52,16 @@ needed asking is usually a docs bug.
 
 ## I want to use this at my company
 
-[crossbearing.dev](https://crossbearing.dev) has the product and the
-five-minute demo. We're working with a small number of design partners under
-SOC 2 / ISO 42001 / customer-security-review pressure — if that's you, email
-[hello@crossbearing.dev](mailto:hello@crossbearing.dev?subject=crossbearing%20%C2%B7%20design%20partner).
+Run it yourself. The engine,
+[`crossbearing/crossbearing`](https://github.com/crossbearing/crossbearing), is
+source-available under FSL-1.1-ALv2, which permits internal use and rules out a
+competing commercial product or service; each release converts to Apache 2.0
+two years after it ships. The verifier and the scenarios are MIT.
+[crossbearing.dev](https://crossbearing.dev) has the five-minute demo.
 
 ## What we don't promise
 
-We're an early-stage team. Response times on public issues are honest rather
+Crossbearing has one maintainer. Response times on public issues are honest rather
 than contractual, and there is no support SLA attached to anything in this
 document. Security reports are the exception and go to the front of the queue —
 acknowledged within three business days.
