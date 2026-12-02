@@ -48,7 +48,7 @@ read-only role connects it.
   trust policies, audit-log exports you provide) and sign with a key you name.
   It cannot create, modify, or delete anything in your account.
 - **Your data never leaves your account.** No backend, no sub-processors, no
-  stored customer data — everything happens inside your trust boundary.
+  stored copy of your data — everything happens inside your trust boundary.
 - **Independently verifiable.** Evidence is only evidence if a counterparty can
   check it *without* trusting — or even contacting — whoever emitted it.
   [`crossbearing/verify`](https://github.com/crossbearing/verify) is an

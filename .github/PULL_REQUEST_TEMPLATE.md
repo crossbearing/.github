@@ -20,7 +20,7 @@ issues here, not in the commit message.
 <!-- Delete this section if the change touches neither.
 
      - Read-only: does this add any call, permission, or dependency that could
-       write to a customer environment?
+       write to an audited environment?
      - Supply chain: does this add a dependency to the engine, or any
        dependency at all to `verify`?
 

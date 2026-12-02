@@ -10,13 +10,13 @@ found is a vulnerability. Neither belongs in a public issue.
 
 ## The two properties a contribution must not break
 
-Crossbearing sells trustworthiness, so two properties are load-bearing in a way
-that outranks any feature. A change that weakens either is not a trade-off we
-make; it's a change we don't ship.
+Crossbearing is only worth running if its evidence can be trusted, so two
+properties are load-bearing in a way that outranks any feature. A change that
+weakens either is not a trade-off we make; it's a change we don't ship.
 
 **Read-only by architecture.** The engine reads — audit logs, IAM trust
-policies, exports the customer provides — and signs with a key the customer
-names. It cannot create, modify, or delete anything in a customer environment.
+policies, exports the operator provides — and signs with a key the operator
+names. It cannot create, modify, or delete anything in an audited environment.
 A pull request that adds a write-capable API call, widens an IAM policy beyond
 read and `kms:Sign`, or takes a dependency that could write, needs to justify
 itself before anything else about it gets reviewed. "It's only used for X" is
@@ -37,13 +37,10 @@ unverified claim.
 ## Workflow
 
 - Every change lands through a pull request — including changes by maintainers,
-  and including this repository. On the four public repositories that rule is
+  and including this repository. On the public repositories that rule is
   enforced by branch protection on `main`. On the private ones it is convention:
   GitHub gates branch protection for private repositories behind a paid plan,
-  so the rule is currently held by discipline rather than by the platform.
-  Stating it the other way round would put a bar in this file that the org does
-  not actually meet, which is the failure this document warns about two
-  sections up.
+  so the rule is held by discipline rather than by the platform.
 - Merges are squash-merges that preserve the authored commit message. Write the
   commit message as the permanent record — what changed and *why*; the diff
   already shows what. Keep the PR description short and link issues there.

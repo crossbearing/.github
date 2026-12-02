@@ -1,7 +1,7 @@
 # Security policy
 
 Crossbearing is a read-only evidence engine that runs **inside your own cloud
-account**: it holds no customer data, has no backend and no sub-processors, and
+account**: it has no backend, no sub-processors and no copy of your data, and
 cannot create, modify, or delete anything in the environments it reads. Most
 classes of vulnerability therefore can't apply to a hosted service we
 operate — there isn't one. What we do care about, and want reported, is
@@ -29,7 +29,7 @@ Helpful to include:
 - Steps to reproduce, or a proof of concept.
 - The impact you see — especially anything that lets evidence be forged,
   tampered with undetected, attributed to the wrong identity, or that would
-  let the engine perform a write against a customer environment.
+  let the engine perform a write against an audited environment.
 
 We'll acknowledge your report within **3 business days**, keep you updated as we
 investigate, and credit you when a fix ships if you'd like the credit. Crossbearing
@@ -50,16 +50,16 @@ sensitive details) and we'll arrange a key.
   shouldn't, bind an action to the wrong identity, or make an unattributed
   action read as attributed (or vice-versa).
 - **The read-only guarantee** — any code path, dependency, or IAM requirement
-  in the engine that could perform a *write* against a customer environment, or
-  exfiltrate data outside the customer's account.
+  in the engine that could perform a *write* against an audited environment, or
+  exfiltrate data outside the audited account.
 - **Supply chain** — anything that breaks the lean-dependency property: an
   unexpected transitive dependency, or a way `crossbearing/verify`'s zero-
   dependency claim could be violated.
 
 ## Not in scope
 
-- Findings that require already having privileged access to the customer's
-  account or audit logs (the engine reads what that account already records).
+- Findings that require already having privileged access to the audited
+  account or its audit logs (the engine reads what that account already records).
 - Theoretical issues without a realistic path to forged or mis-attributed
   evidence.
 - Reports against third-party services (AWS, GitHub, etc.) themselves — please
