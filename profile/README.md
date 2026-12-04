@@ -74,7 +74,7 @@ read-only role connects it.
 
 ### Who built this
 
-Crossbearing was built in 2026 by Brandon Stokes ([@stxkxs](https://github.com/stxkxs)), a
+Crossbearing was built in 2026 by [@stxkxs](https://github.com/stxkxs), a
 platform engineer with SRE and consulting experience at Sony Interactive Entertainment,
 Thoughtworks and Pivotal Labs. Questions about the engine or the evidence format: open an issue
 on [crossbearing/crossbearing](https://github.com/crossbearing/crossbearing/issues). Contact:
