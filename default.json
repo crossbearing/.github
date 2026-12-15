@@ -137,9 +137,12 @@
       ]
     },
     {
-      "description": "Pin GitHub Actions to commit SHAs (supply-chain hardening). A tag is mutable; a SHA is the only reference that means the same thing next week.",
+      "description": "Pin GitHub Actions to commit SHAs (supply-chain hardening). A tag is mutable; a SHA is the only reference that means the same thing next week. The rule leaves out depType uses-with: those are tool versions the manager reads from a setup action's inputs (infra's tofu_version and tflint_version, a setup-python python-version). The input takes a version, not a SHA, so there is nothing to pin, and asking for a digest anyway sends Renovate to look up a release tag spelled like the input; opentofu's input is 1.13.9 while its tags are v1.13.9, so infra's dashboard warned 'Could not determine new digest for update' on every run.",
       "matchManagers": [
         "github-actions"
+      ],
+      "matchDepTypes": [
+        "!uses-with"
       ],
       "pinDigests": true
     },
